@@ -197,6 +197,7 @@ main{position:relative;z-index:1}
 .reveal{position:relative;height:100dvh;overflow:hidden;background:var(--bg)}
 .reveal-media{position:absolute;inset:0;overflow:hidden;clip-path:inset(22% 26% 22% 26% round 28px);will-change:clip-path}
 .reveal-media img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.3);will-change:transform}
+/* Dual-stop gradient scrim preserves WCAG contrast for overlaid typography and telemetry counters */
 .reveal-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,11,.95) 0%,rgba(10,10,11,.2) 38%,transparent 60%),radial-gradient(ellipse 60% 55% at 10% 12%,rgba(10,10,11,.85),transparent 70%)}
 .reveal-inner{position:absolute;inset:0;display:grid;grid-template-rows:1fr auto;padding:110px 0 clamp(28px,4vw,52px)}
 .reveal-title{font-size:clamp(3.4rem,9vw,9.5rem);text-transform:uppercase;align-self:start}
