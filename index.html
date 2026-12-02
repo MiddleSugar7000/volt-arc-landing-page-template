@@ -603,6 +603,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(48px,6vw,80px);overflo
               <div style="display:flex;flex-direction:column">
                 <div class="card-title">Three characters. One switch.</div>
                 <p class="card-body" id="mode-desc">Rounded throttle, high traction control. For cold mornings and wet roads.</p>
+                <!-- WAI-ARIA tablist pattern: controls dynamic torque curve rendering and telemetry readouts -->
                 <div class="mode-tabs" role="tablist" aria-label="Ride mode">
                   <button role="tab" aria-selected="true" data-mode="rain"><i class="ph-light ph-cloud-rain"></i>Rain</button>
                   <button role="tab" aria-selected="false" data-mode="road"><i class="ph-light ph-road-horizon"></i>Road</button>
