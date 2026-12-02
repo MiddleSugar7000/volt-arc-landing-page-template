@@ -395,6 +395,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(48px,6vw,80px);overflo
   .part{display:none}
   .part.on{display:block}
   .stats{grid-template-columns:1fr 1fr;row-gap:26px}
+  /* Mobile fallback replaces GSAP horizontal pin with native CSS scroll-snap carousel */
   .hz-track{height:auto;padding:100px var(--gutter);overflow-x:auto;width:100%;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
   .hz-intro{width:78vw}
   .hz-card{scroll-snap-align:center;margin:0!important;align-self:center!important}
