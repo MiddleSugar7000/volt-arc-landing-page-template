@@ -1035,6 +1035,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
   ring(stator,.052,.112,.29,0,M.titanium);ring(stator,.055,.094,.022,.159,M.steel);
   ring(stator,.057,.069,.024,.175,M.recess);
   // Three phase terminals, insulated feedthroughs and curved copper conductors.
+  // Cubic splines route solid copper busbars from stator windings to external phase blocks
   for(let i=0;i<3;i++){
     const x=(i-1)*.075;
     const terminal=block(.048,.084,.048,.008,M.insulation);terminal.position.set(x,.526,0);stator.add(terminal);
