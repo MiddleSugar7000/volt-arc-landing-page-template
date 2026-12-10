@@ -1071,6 +1071,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
   addPart(brake,.222,1.65,0);
 
   // Opposed-piston caliper: two cast halves, pad gap, bridge bolts and bleed nipple.
+  // Mounted at 0.63 rad along the rotor sweep with braided hydraulic line spline
   const caliper=new THREE.Group(),body=new THREE.Group();
   for(const z of [-.048,.048]){
     const half=block(.32,.131,.049,.032,M.gold);half.position.z=z;body.add(half);
