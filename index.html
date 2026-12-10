@@ -986,6 +986,7 @@ function createMotor(scene) {
   addPart(rim,0,-1.49,.29);
 
   // 32 separate wedge magnets per rotor, in a machined retaining cassette.
+  // Alternating magnet/magnetB materials visualize opposing North/South Halbach pole polarity
   function rotor(front){
     const group=new THREE.Group();
     ring(group,.112,.517,.033,0,M.dark);ring(group,.49,.52,.013,.023,M.titanium);
