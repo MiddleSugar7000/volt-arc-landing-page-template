@@ -955,6 +955,7 @@ function createMotor(scene) {
       position.setXY(i,x*(r-cut)/r,y*(r-cut)/r);
     }
   }
+  // Recompute smooth vertex normals after carving drainage sipes so specular highlights catch groove edges
   tyreGeo.computeVertexNormals();
   tyre.add(new THREE.Mesh(tyreGeo,M.tire));
   const letters=sidewall();letters.position.z=.2055;tyre.add(letters);
