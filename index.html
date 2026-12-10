@@ -702,6 +702,7 @@ footer{border-top:1px solid var(--line);padding-top:clamp(48px,6vw,80px);overflo
   </footer>
 </main>
 
+<!-- 7-second preloader failsafe timer ensures page visibility even if CDN scripts fail -->
 <script>
 /* Failsafe: never leave the loader stuck if a script fails */
 setTimeout(function(){var l=document.querySelector('.loader');if(l){l.remove();document.body.classList.remove('is-loading');}},7000);
