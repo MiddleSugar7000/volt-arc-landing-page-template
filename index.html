@@ -1104,6 +1104,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
     for(const [material,geometries] of batches){
       const combined=mergeGeometries(geometries,false);
       if(combined)part.obj.add(new THREE.Mesh(combined,material));
+      // Immediately release intermediate cloned BufferGeometries to prevent WebGL memory leaks
       geometries.forEach(g=>g.dispose());
     }
   }
