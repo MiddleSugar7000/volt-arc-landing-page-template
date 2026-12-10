@@ -981,6 +981,7 @@ function createMotor(scene) {
   }
   ring(rim,.09,.177,.16,0,M.dark);ring(rim,.092,.135,.176,0,M.steel);
   fasteners(rim,8,.157,.09,M,Math.PI/8,.011);
+  // Angled tubeless air valve stem mounted on the carbon wheel drop-center barrel
   const valve=new THREE.Mesh(axis(new THREE.CylinderGeometry(.012,.014,.068,12)),M.dark);valve.position.set(.70,.27,.17);rim.add(valve);
   addPart(rim,0,-1.49,.29);
 
