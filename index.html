@@ -934,6 +934,7 @@ function createMotor(scene) {
     limeLine:new THREE.MeshBasicMaterial({color:0xC6FF00,toneMapped:false}),
   };
   const wheel=new THREE.Group();scene.add(wheel);const parts=[];
+  // Register sub-assembly with assembled/exploded Z-offsets, stagger delay, and spin/radial flags
   function addPart(obj,z0,z1,delay,spins=true,out=null){obj.position.z=z0;wheel.add(obj);parts.push({obj,z0,z1,delay,spins,out,base:obj.position.clone()});return obj;}
   function ring(group,inner,outer,depth,z,material){const m=annulus(inner,outer,depth,material);m.position.z=z;group.add(m);return m;}
 
