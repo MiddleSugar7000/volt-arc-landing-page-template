@@ -898,6 +898,11 @@ function machinedFinish() {
   texture.repeat.set(.72,.72);texture.offset.set(.5,.5);texture.anisotropy=8;return texture;
 }
 
+/**
+ * Procedurally constructs the complete axial-flux hub motor and carbon wheel assembly.
+ * Returns the root wheel group, animated exploded-view part descriptors, and internal stator light.
+ * @param {THREE.Scene} scene - Target Three.js scene
+ */
 function createMotor(scene) {
   const carbon=surfaceTexture('carbon'), rubber=surfaceTexture('rubber');
   carbon.repeat.set(1,1);
