@@ -1061,6 +1061,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
     const g=new THREE.ExtrudeGeometry(carrier,{depth:.022,bevelEnabled:true,bevelSize:.004,bevelThickness:.003,bevelSegments:2});g.translate(0,0,-.011);
     const arm=new THREE.Mesh(g,M.dark);arm.rotation.z=a;brake.add(arm);
   }
+  // 9 floating anodized-gold rotor bobbins joining the outer steel track to the inner carrier spider
   circularInstances(brake,axis(new THREE.CylinderGeometry(.025,.025,.025,24)),M.gold,9,.478,.014,.08);
   circularInstances(brake,axis(new THREE.CylinderGeometry(.011,.011,.027,16)),M.recess,9,.478,.015,.08);
   fasteners(brake,6,.145,.028,M,0,.01);
