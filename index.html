@@ -822,6 +822,7 @@ function circularInstances(group,geometry,material,count,radius,z,phase=0) {
  * @param {number} [size=.012] - Bolt head base diameter scale
  */
 function fasteners(group,count,radius,z,M,phase=0,size=.012) {
+  // Stack washer cylinder, hexagonal titanium bolt head, and internal drive recess per fastener
   circularInstances(group,axis(new THREE.CylinderGeometry(size*1.45,size*1.45,.006,24)),M.steel,count,radius,z,phase);
   circularInstances(group,axis(new THREE.CylinderGeometry(size,size,.014,6)),M.titanium,count,radius,z+.007,phase);
   circularInstances(group,axis(new THREE.CylinderGeometry(size*.44,size*.44,.001,6)),M.recess,count,radius,z+.0145,phase);
