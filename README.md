@@ -75,6 +75,7 @@ npx serve .
 
 ## Customize it
 
+<!-- Centralizing palette, radius, and easing tokens on :root enables one-line theme customization -->
 | What | Where |
 | --- | --- |
 | Colors, radii, easing | CSS variables on `:root` in `index.html` (`--bg`, `--text`, `--lime`, `--r-card`…) |
