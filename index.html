@@ -78,6 +78,7 @@ body::after{
 }
 
 /* ---------- WebGL stage ---------- */
+/* Fixed viewport canvas behind main content (z-index: 0) with pointer-events disabled */
 #gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
 main{position:relative;z-index:1}
 
