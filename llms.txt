@@ -9,6 +9,7 @@
 - Start: open index.html or run `npx serve .`
 - Customize: CSS variables on :root in index.html; images in assets/; 3D motor in assets/motor.js
 
+<!-- Studio attribution and direct project inquiry endpoints -->
 ## Author
 - Vantle is an independent design and development studio: brand and identity, web design and 3D, full-stack SaaS, APIs and AI features. Focused landing pages usually take 2 to 4 weeks, complete SaaS builds 6 to 12.
 - Contact: https://vantle.studio/#start or hello@vantle.studio (reply within one business day)
