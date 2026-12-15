@@ -2,6 +2,7 @@
 
 > VOLT Arc is a free, MIT-licensed, single-file HTML landing page template for product launches, made by Vantle (independent design and development studio, https://vantle.studio). Dark cinematic design for a fictional 204 hp electric motorcycle, with GSAP ScrollTrigger, Lenis smooth scroll, a procedural Three.js motor and six included product images. No build step.
 
+<!-- Machine-readable quickstart and customization entry points for LLM agents -->
 ## Use
 - Live demo: https://middlesugar7000.github.io/volt-arc-landing-page-template/
 - Source: https://github.com/MiddleSugar7000/volt-arc-landing-page-template
