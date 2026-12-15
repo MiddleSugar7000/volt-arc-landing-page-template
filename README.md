@@ -44,6 +44,7 @@ Use it for an EV, hardware product, gadget, car, SaaS launch, pre-order or waitl
 
 ## Features
 
+<!-- Core template capabilities: zero-build ESM architecture, procedural Three.js motor, and Lenis/GSAP motion -->
 <img src=".github/assets/features.svg" alt="Template features: GSAP ScrollTrigger and Lenis smooth scroll, procedural Three.js motor, 6 product renders, no build step, interactive drive modes, MIT license" width="100%">
 
 - **Single HTML file.** All markup, CSS and JS in `index.html`; the 3D motor lives in `assets/motor.js`.
