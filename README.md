@@ -64,6 +64,7 @@ git clone https://github.com/MiddleSugar7000/volt-arc-landing-page-template.git
 cd volt-arc-landing-page-template
 ```
 
+<!-- Static HTTP serving ensures native ES module import maps resolve cleanly without CORS file:// restrictions -->
 Open `index.html` directly, or serve the folder (recommended, because the Three.js module uses an import map):
 
 ```bash
