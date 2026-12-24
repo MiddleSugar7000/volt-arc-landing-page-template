@@ -1337,6 +1337,7 @@ resize(); addEventListener('resize', resize);
 let spin = 0, last = performance.now(), frameNo = 0, lastExplode = -1, slowAcc = 0, lastDprChange = 0;
 let running = true, scrollIdleAt = 0, curDpr = dpr;
 function frame(now) {
+  // Cap frame delta at 50ms to prevent large physics/spin jumps after tab switches
   const dt = Math.min(.05, (now - last) / 1000); last = now;
   canvas.style.opacity = S.opacity;
   // Canvas fully faded out: stop the loop entirely until it is needed again
