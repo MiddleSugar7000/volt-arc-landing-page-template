@@ -1509,6 +1509,7 @@ gsap.timeline({ scrollTrigger: { trigger: '#manifesto', start: 'top bottom', end
     });
   };
   walk(p);
+  // Scrub word spans sequentially from 0.14 to 1.0 opacity across viewport traversal
   if (!reduce) gsap.to('#mtext .w', { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: '#mtext', start: 'top 78%', end: 'bottom 45%', scrub: true } });
 }
 
