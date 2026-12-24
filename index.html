@@ -316,6 +316,7 @@ main{position:relative;z-index:1}
 .launch-grid{display:grid;grid-template-columns:1fr minmax(320px,560px) 1fr;align-items:center;gap:clamp(24px,4vw,64px)}
 .launch-copy h2{font-size:clamp(2.6rem,5vw,5rem);max-width:9ch}
 .launch-copy p{color:var(--muted);margin-top:18px;max-width:30ch}
+/* Square aspect-ratio container receives high-frequency micro-shake transforms at speed */
 .gauge{position:relative;aspect-ratio:1;width:100%;will-change:transform}
 #gauge{position:absolute;inset:0;width:100%;height:100%}
 .gauge-read{position:absolute;inset:0;display:grid;place-items:center;align-content:center;text-align:center}
