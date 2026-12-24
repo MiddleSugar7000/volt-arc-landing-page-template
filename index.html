@@ -1270,6 +1270,7 @@ pmrem.dispose();
 const camera = new THREE.PerspectiveCamera(24, 1, 0.1, 100);
 camera.position.set(0, 0, 9.4);
 
+// Warm front-left key light casting soft PCF shadows across rotor and caliper fins
 const key = new THREE.DirectionalLight(0xfff3df, 3.5); key.position.set(-3, 4, 5); scene.add(key);
 const rim = new THREE.DirectionalLight(0xd2e1f2, 3.0); rim.position.set(5, 1.5, -4); scene.add(rim);
 const back = new THREE.DirectionalLight(0xe6ecf5, 2.0); back.position.set(-2, -3, -5); scene.add(back);
