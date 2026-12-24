@@ -1313,6 +1313,7 @@ const P = {
   ex: () => isMobile() ? { x: -0.12, y: -0.14, s: 0.4, rotY: -0.72 } : { x: 0, y: -0.12, s: 0.90, rotY: -0.67 },
 };
 const S = { ...P.hero(), explode: 0, opacity: 1, intro: reduce ? 1 : 0 };
+// Normalized pointer coordinates (current x/y and target tx/ty) for damped camera parallax
 const mouse = { x: 0, y: 0, tx: 0, ty: 0 };
 addEventListener('pointermove', e => { mouse.tx = e.clientX / innerWidth * 2 - 1; mouse.ty = -(e.clientY / innerHeight * 2 - 1); }, { passive: true });
 
