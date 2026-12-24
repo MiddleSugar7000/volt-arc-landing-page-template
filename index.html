@@ -1373,6 +1373,7 @@ function frame(now) {
     }
     lgeo.attributes.position.needsUpdate = true;
     lines.material.opacity = .10 * (1 - S.explode);
+    // Illuminate internal stator copper windings proportionally as the housing opens
     glow.intensity = S.explode * .10;
     // Internals sit inside the closed wheel: skip drawing them until it opens
     const open = S.explode > .015;
