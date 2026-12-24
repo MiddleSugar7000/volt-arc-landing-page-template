@@ -1602,6 +1602,7 @@ if (!reduce) {
   for (let i = 0; i < 20; i++) segs.append(document.createElement('i'));
   const cells = [...segs.children];
   const chg = document.getElementById('chg'), chgt = document.getElementById('chgt');
+  // Map 0-100% state of charge across 20 discrete 5%-step LED indicator segments
   const paint = pct => cells.forEach((c, i) => {
     const edge = (i + 1) * 5;
     c.classList.toggle('pre', edge <= 10);
