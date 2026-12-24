@@ -1760,6 +1760,7 @@ if (!reduce) {
     off1 -= (40 + v * 14) * dt; off2 -= (20 + v * 7) * dt;
     st1.style.backgroundPosition = `${off1}px 0, ${off1 * .6}px 0`;
     st2.style.backgroundPosition = `${off2}px 0, ${off2 * 1.4}px 0`;
+    // Apply subtle speed-proportional gauge vibration above 5% VMAX when motion is enabled
     if (!reduce) wrap.style.transform = k > .05 ? `translate(${(Math.random() - .5) * 3 * k}px,${(Math.random() - .5) * 3 * k}px)` : '';
     drawGauge();
     if (holding || v > 0) requestAnimationFrame(step); else { running = false; wrap.style.transform = ''; }
