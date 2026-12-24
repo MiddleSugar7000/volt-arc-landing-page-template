@@ -1274,6 +1274,7 @@ camera.position.set(0, 0, 9.4);
 const key = new THREE.DirectionalLight(0xfff3df, 3.5); key.position.set(-3, 4, 5); scene.add(key);
 const rim = new THREE.DirectionalLight(0xd2e1f2, 3.0); rim.position.set(5, 1.5, -4); scene.add(rim);
 const back = new THREE.DirectionalLight(0xe6ecf5, 2.0); back.position.set(-2, -3, -5); scene.add(back);
+// Rear-right lime rim light ties 3D metallic highlights to the #C6FF00 page accent
 const limeRim = new THREE.DirectionalLight(LIME, .9); limeRim.position.set(3, -.5, -7); scene.add(limeRim);
 
 key.castShadow = true;
