@@ -263,6 +263,7 @@ main{position:relative;z-index:1}
 .b-weight,.b-range{grid-column:span 1}
 .b-modes{grid-column:span 4}
 .b-battery .core{padding:0;justify-content:flex-end}
+/* Slow 1.4s cubic-bezier zoom on hover inside overflow-hidden battery bento shell */
 .b-battery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
 .b-battery:hover img{transform:scale(1.05)}
 .b-battery .core::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,11,.96) 8%,rgba(10,10,11,.3) 55%,transparent)}
