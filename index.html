@@ -201,6 +201,7 @@ main{position:relative;z-index:1}
 /* Brand manifesto section: high-impact display paragraph with inline pill image elements */
 .manifesto{padding:clamp(120px,16vw,220px) 0}
 .manifesto p{font-family:"Clash Display",sans-serif;font-weight:500;font-size:clamp(2rem,4.4vw,4.6rem);line-height:1.08;letter-spacing:-.015em;max-width:22ch}
+/* Unread manifesto word spans start at 14% opacity; GSAP scrub drives reveal without CSS lag */
 .manifesto .w{opacity:.14;transition:none}
 .pill-img{display:inline-block;width:2.3em;height:.92em;border-radius:999px;vertical-align:-.06em;margin:0 .12em;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
 
