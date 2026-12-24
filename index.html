@@ -1266,6 +1266,7 @@ pmrem.dispose();
  * Positions a telephoto 24-degree perspective camera and balances key, rim, and back lights
  * with configured orthographic shadow camera bounds and shadow map biases.
  */
+// Narrow 24-degree telephoto lens minimizes perspective foreshortening on the hub motor
 const camera = new THREE.PerspectiveCamera(24, 1, 0.1, 100);
 camera.position.set(0, 0, 9.4);
 
