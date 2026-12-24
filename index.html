@@ -1436,6 +1436,7 @@ else {
   const lc = document.getElementById('lc');
   const bar = document.querySelector('.loader-bar i');
   const ld = { v: 0 };
+  // Gate preloader dismissal on both the 1.8s counter tween and full window load readiness
   const loaded = new Promise(r => document.readyState === 'complete' ? r() : addEventListener('load', r));
   gsap.to(ld, {
     v: 100, duration: 1.8, ease: 'power2.inOut',
