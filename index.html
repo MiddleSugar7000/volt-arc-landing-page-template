@@ -1141,6 +1141,7 @@ const isMobile = () => innerWidth < 768;
 const LIME = 0xC6FF00;
 // Clamps scalar value v to closed interval [a, b]
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+// Hermite smoothstep interpolation curve (3t^2 - 2t^3) for C1-continuous easing
 const smooth = t => t * t * (3 - 2 * t);
 
 /* ---------- Smooth scroll ---------- */
