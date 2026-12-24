@@ -1383,6 +1383,7 @@ function frame(now) {
     frameNo++;
     const moving = Math.abs(S.explode - lastExplode) > 1e-4; lastExplode = S.explode;
     // Closed wheel: shadows are barely visible, so the shadow pass runs only twice a second
+    // Throttle shadow map updates (every 3 frames open, every 30 frames closed) unless parts are actively moving
     if (moving || frameNo % (open ? 3 : 30) === 0) renderer.shadowMap.needsUpdate = true;
     // Lower resolution while scrolling, full resolution once the page settles
     if (vel > .4) scrollIdleAt = now + 220;
