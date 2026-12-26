@@ -1690,6 +1690,7 @@ if (!reduce) {
   }
   draw();
   addEventListener('resize', draw);
+  // Redraw canvas axis labels once Satoshi web font finishes loading
   document.fonts && document.fonts.ready.then(draw);
   /**
    * Drive mode tab selector:
