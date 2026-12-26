@@ -926,6 +926,7 @@ function machinedFinish() {
  * @param {THREE.Scene} scene - Target Three.js scene
  */
 function createMotor(scene) {
+  // Generate procedural 1024x512 carbon weave and vulcanized rubber bump textures
   const carbon=surfaceTexture('carbon'), rubber=surfaceTexture('rubber');
   carbon.repeat.set(1,1);
   // Physically-based rendering (PBR) material dictionary configured for industrial hyper-realism
