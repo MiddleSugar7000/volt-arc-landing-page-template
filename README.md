@@ -127,6 +127,7 @@ Yes. Tell us about it at [hello@vantle.studio](mailto:hello@vantle.studio) or th
 
 [MIT](LICENSE) © MiddleSugar7000. A ⭐ or a link back to [vantle.studio](https://vantle.studio/?utm_source=github&utm_medium=license&utm_campaign=volt-arc) is appreciated, never required.
 
+<!-- Studio attribution, capabilities summary, and selected open-source showcase -->
 ## Built by Vantle
 
 <a href="https://vantle.studio/?utm_source=github&utm_medium=readme&utm_campaign=volt-arc"><img src=".github/assets/vantle.svg" alt="Vantle, an independent design and development studio. A good idea, in full focus." width="100%"></a>
