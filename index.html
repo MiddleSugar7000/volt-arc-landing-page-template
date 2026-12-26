@@ -1269,6 +1269,7 @@ softbox(6, 5, 0, 1, 7, .65, 0xf1f4f8);
 const studioMap = pmrem.fromScene(studio, .035);
 scene.environment = studioMap.texture;
 scene.environmentIntensity = .85;
+// Dispose temporary softbox planes and PMREM generator immediately after baking
 studio.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose();}});
 pmrem.dispose();
 
