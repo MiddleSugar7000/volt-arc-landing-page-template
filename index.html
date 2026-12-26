@@ -1071,6 +1071,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
     const path=new THREE.CatmullRomCurve3([new THREE.Vector3(x,.46,.01),new THREE.Vector3(x,.53,.025),new THREE.Vector3(x,.585,.055)]);
     stator.add(new THREE.Mesh(new THREE.TubeGeometry(path,12,.009,8,false),M.copper));
   }
+  // Internal warm point light illuminating copper windings when exploded view opens
   const glow=new THREE.PointLight(0xe2d3b8,0,1.2,2);stator.add(glow);
   stator.userData.internal=true;addPart(stator,0,.02,.15,false);
 
