@@ -1436,6 +1436,7 @@ const heroLines = gsap.utils.toArray('.hero h1 .line > span');
 function intro() {
   document.body.classList.remove('is-loading');
   lenis && lenis.start();
+  // Reduced-motion path removes preloader immediately and snaps 3D stage to full scale
   if (reduce) { loader.remove(); S.intro = 1; return; }
   const tl = gsap.timeline();
   tl.to(loader, { yPercent: -100, duration: 1.1, ease: 'expo.inOut', onComplete: () => loader.remove() })
