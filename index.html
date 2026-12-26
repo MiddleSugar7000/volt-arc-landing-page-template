@@ -1558,6 +1558,7 @@ if (!reduce) {
  * Translates track horizontally by (scrollWidth - innerWidth) while driving nested containerAnimation
  * parallax offsets on internal card images for multi-plane depth.
  */
+// Restrict horizontal ScrollTrigger pin to desktop viewports with motion enabled
 const mm = gsap.matchMedia();
 mm.add('(min-width: 768px) and (prefers-reduced-motion: no-preference)', () => {
   const track = document.querySelector('.hz-track');
