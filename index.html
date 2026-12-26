@@ -1031,6 +1031,7 @@ function createMotor(scene) {
     if(front) group.rotation.y=Math.PI;
     return group;
   }
+  // Mark internal rotors and stator hidden until housing separates (S.explode > 0.015)
   const frontRotor=rotor(true);frontRotor.userData.revealFace=true;
   frontRotor.userData.internal=true;addPart(frontRotor,.079,.79,.11);
   const rearRotor=rotor(false);rearRotor.userData.internal=true;addPart(rearRotor,-.079,-.76,.20);
