@@ -1797,6 +1797,7 @@ if (!reduce) {
   btn.addEventListener('contextmenu', e => e.preventDefault());
   const launchSec = document.querySelector('.launch');
   let inView = false;
+  // Automatically release throttle and scope Spacebar launch shortcut while section is >=35% visible
   new IntersectionObserver(([e]) => { inView = e.isIntersecting; if (!inView) stop(); }, { threshold: .35 }).observe(launchSec);
   addEventListener('keydown', e => {
     const tag = (e.target.tagName || '').toLowerCase();
