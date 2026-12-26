@@ -1121,6 +1121,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
   // Batch fixed details per moving assembly; winding and bolt arrays stay instanced.
   // Performance optimization: consolidate disparate static sub-meshes into unified BufferGeometries per material.
   // This reduces WebGL draw calls by over 90% while preserving individual assembly group animation transforms.
+  // Bake world transforms before flattening static sub-meshes into per-material batches
   wheel.updateMatrixWorld(true);
   for(const part of parts){
     const batches=new Map(), inverse=part.obj.matrixWorld.clone().invert(), originals=[];
