@@ -1085,6 +1085,7 @@ fasteners(stator,9,.491,.065,M,0,.008);
   const brakeGeo=new THREE.ExtrudeGeometry(s,{depth:.015,bevelEnabled:true,bevelSize:.001,bevelThickness:.001,bevelSegments:1,curveSegments:36});brakeGeo.translate(0,0,-.0075);
   brake.add(new THREE.Mesh(brakeGeo,M.steel));
   ring(brake,.104,.185,.034,0,M.dark);
+  // Nine-arm asymmetric anodized carrier spider connecting hub flange to floating track
   for(let i=0;i<9;i++){
     const a=i/9*TAU;const carrier=new THREE.Shape();
     carrier.moveTo(.15,-.037);carrier.lineTo(.33,-.023);carrier.lineTo(.472,.012);carrier.lineTo(.494,.046);carrier.lineTo(.46,.071);carrier.lineTo(.30,.035);carrier.lineTo(.15,.025);carrier.closePath();
