@@ -1265,6 +1265,7 @@ softbox(2, 4, -3, 0, -4, 2, 0xe4edff);
 softbox(2, 9, -6, 1, 0, 1.8, 0xffffff);
 softbox(6, 5, 0, 1, 7, .65, 0xf1f4f8);
 // Bake pre-filtered roughness mipmaps on the GPU and attach to main scene environment
+// Filter softbox studio into roughness-mipmapped environment map (sigma 0.035)
 const studioMap = pmrem.fromScene(studio, .035);
 scene.environment = studioMap.texture;
 scene.environmentIntensity = .85;
