@@ -1388,6 +1388,7 @@ function frame(now) {
     // Illuminate internal stator copper windings proportionally as the housing opens
     glow.intensity = S.explode * .10;
     // Internals sit inside the closed wheel: skip drawing them until it opens
+    // Toggle internal rotor/stator visibility once exploded offset exceeds 1.5%
     const open = S.explode > .015;
     for (const p of parts) if (p.obj.userData.internal) p.obj.visible = open;
     // Throttled shadow map passes and adaptive DPR resolution scaling based on scrolling velocity and frame delta
