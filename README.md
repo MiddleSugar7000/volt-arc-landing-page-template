@@ -87,6 +87,7 @@ npx serve .
 
 ## Page sections
 
+<!-- Eight sequential sections transitioning from fixed WebGL 3D stage to interactive telemetry -->
 1. **Preloader** with a rolling percentage counter and Promise-gated asset reveal
 2. **Hero** — "Violent." headline over the hero render
 3. **Motor** — the procedural Three.js axial-flux motor
