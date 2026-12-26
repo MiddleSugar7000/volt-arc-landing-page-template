@@ -1404,6 +1404,7 @@ function frame(now) {
     if (want !== curDpr) { curDpr = want; renderer.setPixelRatio(want); resize(); }
     renderer.render(scene, camera);
     // Adaptive resolution: drop DPR if frames are consistently slow
+    // Exponential moving average of slow frames (>24ms / <42fps) triggers DPR step-down
     slowAcc = slowAcc * .95 + (dt > .024 ? 1 : 0) * .05;
     if (slowAcc > .6 && dpr > 1 && now - lastDprChange > 1500) {
       dpr = Math.max(1, dpr - .25); lastDprChange = now; slowAcc = 0;
