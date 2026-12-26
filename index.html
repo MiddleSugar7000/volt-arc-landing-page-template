@@ -964,6 +964,7 @@ function createMotor(scene) {
 
   // Rounded sport tyre: shoulders, bead seats, sidewall lettering and recessed sipes.
   // Profile points define a high-performance 190/55 ZR 17 superellipse cross-section.
+  // Superellipse sport tire cross-section revolved 400 segments around the hub axis
   const tyre=new THREE.Group();const profile=[];
   for(let i=0;i<=64;i++){const a=i/64*TAU;profile.push(new THREE.Vector2(.904+.126*Math.cos(a),.205*Math.sign(Math.sin(a))*Math.pow(Math.abs(Math.sin(a)),.7)));}
   const tyreGeo=axis(new THREE.LatheGeometry(profile,400));
