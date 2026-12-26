@@ -1716,6 +1716,7 @@ if (!reduce) {
   const btn = document.getElementById('hold');
   const spd = document.getElementById('spd'), lt = document.getElementById('lt'), l100 = document.getElementById('l100'), lmax = document.getElementById('lmax'), hit = document.getElementById('hit');
   const st1 = document.getElementById('streaks'), st2 = document.getElementById('streaks2');
+  // First-order acceleration constants: 290 km/h top speed, 5.67s time constant (~2.4s 0-100)
   const VMAX = 290, TAU = 5.67;
   let v = 0, t = 0, holding = false, running = false, hit100 = false, best = 0, prev = 0, off1 = 0, off2 = 0;
 
