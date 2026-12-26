@@ -1818,6 +1818,7 @@ if (!reduce) {
   const form = document.getElementById('rform'), core = document.getElementById('rcore');
   const btn = document.getElementById('rbtn'), label = document.getElementById('rlabel');
   const name = document.getElementById('f-name'), email = document.getElementById('f-email');
+  // Synchronize visual .invalid state, error message text, and aria-invalid attribute
   const setErr = (input, msg) => {
     const f = input.closest('.field'); f.classList.toggle('invalid', !!msg);
     f.querySelector('.err').textContent = msg || '';
