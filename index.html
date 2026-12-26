@@ -1051,6 +1051,7 @@ function createMotor(scene) {
     return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts,true,'centripetal'),40,.0062,5,true);
   };
   const dummy=new THREE.Object3D();let coils;
+  // Two-layer instanced copper coil stack (9 inner turns + 8 outer turns across 18 teeth)
   for(let layer=0;layer<2;layer++){
     const turns=layer?8:9;
     coils=new THREE.InstancedMesh(turnGeo(layer),M.copper,18*turns);
