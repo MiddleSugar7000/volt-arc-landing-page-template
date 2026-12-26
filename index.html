@@ -983,6 +983,7 @@ function createMotor(scene) {
   // Recompute smooth vertex normals after carving drainage sipes so specular highlights catch groove edges
   tyreGeo.computeVertexNormals();
   tyre.add(new THREE.Mesh(tyreGeo,M.tire));
+  // Offset sidewall decal mesh 0.5mm proud of rubber shoulder to avoid Z-fighting
   const letters=sidewall();letters.position.z=.2055;tyre.add(letters);
   for(const z of [-.171,.171])ring(tyre,.784,.801,.022,z,M.recess);
   addPart(tyre,0,-2.24,.37);
