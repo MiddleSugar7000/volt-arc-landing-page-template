@@ -1830,7 +1830,8 @@ if (!reduce) {
     let ok = true;
     if (name.value.trim().length < 2) { setErr(name, 'Please enter your full name.'); ok = false; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) { setErr(email, 'That email address does not look right.'); ok = false; }
-    if (!ok) { (form.querySelector('[aria-invalid="true"]') || name).focus(); return; }
+    // Move keyboard focus directly to the first invalid form control on validation failure
+  if (!ok) { (form.querySelector('[aria-invalid="true"]') || name).focus(); return; }
     btn.disabled = true; btn.classList.add('loading'); label.textContent = 'Holding your slot';
     setTimeout(() => {
       core.classList.add('done');
